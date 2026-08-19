@@ -1,0 +1,118 @@
+.quiz-container {
+    width: 900px;
+    max-width: 95%;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.quiz-container h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.quiz-subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.question-card {
+    background: #f8f9fa;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #198754;
+}
+
+.question-card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.district-name {
+    color: #198754;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.question-card label {
+    display: block;
+    padding: 12px;
+    margin: 8px 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.question-card label:hover {
+    background: #e9f7ef;
+}
+
+.submit-button {
+    display: block;
+    margin: 30px auto 0;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 8px;
+    background: #198754;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: #146c43;
+}
+
+.result-container {
+    width: 600px;
+    max-width: 90%;
+    background: white;
+    padding: 50px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.result-container h1 {
+    margin-bottom: 15px;
+}
+
+.result-message {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.score-box {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.score {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.percentage {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.home-button {
+    display: inline-block;
+    padding: 14px 30px;
+    margin-left: 10px;
+    background: #6c757d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
